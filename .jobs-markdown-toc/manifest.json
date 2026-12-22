@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "files": [
+    "AGENTS.md",
+    "README.md",
+    ".jobs-markdown-toc/README.md"
+  ],
+  "countOnly": []
+}

@@ -1,0 +1,49 @@
+# 父仓尚未设置远端，固定使用各产品已核实的公开克隆地址。
+[submodule "JobsDeviceInfo"]
+	path = JobsDeviceInfo
+	url = https://github.com/JobsKits/JobsDeviceInfo.git
+	branch = main
+[submodule "JobsIM"]
+	path = JobsIM
+	url = https://github.com/JobsKits/JobsIM.git
+	branch = main
+[submodule "JobsIMKits"]
+	path = JobsIMKits
+	url = https://github.com/JobsKits/JobsIMKits.git
+	branch = main
+[submodule "JobsInlineAsk"]
+	path = JobsInlineAsk
+	url = https://github.com/JobsKits/JobsInlineAsk.git
+	branch = main
+[submodule "JobsMobileDB"]
+	path = JobsMobileDB
+	url = https://github.com/JobsKits/JobsMobileDB.git
+	branch = main
+[submodule "JobsOCR"]
+	path = JobsOCR
+	url = https://github.com/JobsKits/JobsOCR.git
+	branch = main
+[submodule "JobsRelayKits"]
+	path = JobsRelayKits
+	url = https://github.com/JobsKits/JobsRelayKits.git
+	branch = main
+[submodule "JobsRemote"]
+	path = JobsRemote
+	url = https://github.com/JobsKits/JobsRemote.git
+	branch = main
+[submodule "JobsRemoteKits"]
+	path = JobsRemoteKits
+	url = https://github.com/JobsKits/JobsRemoteKits.git
+	branch = main
+[submodule "啄木鸟维修平台"]
+	path = 啄木鸟维修平台
+	url = https://github.com/JobsKits/fixBird2.git
+	branch = main
+[submodule "学术服务平台"]
+	path = 学术服务平台
+	url = https://github.com/JobsKits/AcademicServices.git
+	branch = main
+[submodule "语言学习（单机版）"]
+	path = 语言学习（单机版）
+	url = https://github.com/JobsKits/JobsLanguageLearning.git
+	branch = main
