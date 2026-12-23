@@ -1,11 +1,11 @@
-# 父仓尚未设置远端，固定使用各产品已核实的公开克隆地址。
+# JobsIM 两期共用同组织仓库，各自固定提交，其他产品保留原克隆地址。
 [submodule "JobsDeviceInfo"]
 	path = JobsDeviceInfo
 	url = https://github.com/JobsKits/JobsDeviceInfo.git
 	branch = main
 [submodule "JobsIM"]
-	path = JobsIM
-	url = https://github.com/JobsKits/JobsIM.git
+	path = JobsIM@1
+	url = ../JobsIM.git
 	branch = main
 [submodule "JobsIMKits"]
 	path = JobsIMKits
@@ -47,3 +47,7 @@
 	path = 语言学习（单机版）
 	url = https://github.com/JobsKits/JobsLanguageLearning.git
 	branch = main
+[submodule "JobsIM@2"]
+	path = JobsIM@2
+	url = ../JobsIM.git
+	branch = standard
