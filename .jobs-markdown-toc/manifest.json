@@ -2,6 +2,7 @@
   "version": 1,
   "files": [
     "AGENTS.md",
+    "JobsIM/AGENTS.md",
     "README.md",
     ".jobs-markdown-toc/README.md"
   ],
