@@ -10,6 +10,7 @@
 - [🔥 前言](#%E5%89%8D%E8%A8%80)
 - [一、总览必须同任务更新](#readme-sync)
 - [二、产品根 README](#product-readmes)
+- [三、多环境部署同步](#deployment-parity)
 
 </details>
 <!-- jobs-toc:end -->
@@ -30,5 +31,10 @@
 ## 二、<span id="product-readmes">产品根 README</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
 - 新增、重整或核对 `JobsProds/` 下任何产品的根 `README.md` 或父产品总览时，先读本机 [jobs-product-readme](</Users/jobs/.agents/skills/jobs-product-readme/SKILL.md>)。现有和未来产品统一使用该内容规范。子目录文档仍遵循各专项。
+
+## 三、<span id="deployment-parity">多环境部署同步</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
+
+- 同一产品同一版本的各环境部署入口共用一份运行代码。任一侧有改动或报错，按 `jobs-software-project` 的多环境部署同步规则，同轮更新其余适用平台的实现、反部署、归零、快捷入口、测试与说明。按系统适配路径、权限、工具和服务管理，独立保存实例数据与凭据。
+- 各产品在项目级 Skill 或 AGENTS 维护真实平台和入口。新建、增减环境或复制工作树时逐端核对源码、依赖和本机引用。交付列明平台差异、隔离回归、原生实测和待验项。JobsIM 公共修复从最低受影响期逐级合入。
 
 <a id="🔚" href="#前言" style="font-size:17px; color:green; font-weight:bold;">我是有底线的➤点我回到首页</a>

@@ -25,7 +25,7 @@
 
 ## 🔥 <span id="前言">前言</span>
 
-> 当前总行数：86（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
+> 当前总行数：87（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
 
 JobsProds 通过 [**Git**](https://git-scm.com/) [子模块](#submodules)汇集 **12 个独立工程**。每个工程单独管理源码、版本和发布流程。同一产品的各端放在一起，独立中间件与宿主平级。
 
@@ -132,6 +132,8 @@ AI 使用的本地代码地图由 CodeGraph 维护在受支持单元的 `.codegr
 ## 五、<span id="delivery">部署与发布</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
 部署、构建和安装脚本在支持颜色的终端用绿色简述操作范围，用红色加粗提示确认。退出码 `0` 显示为绿色，非零码显示为红色，数字后恢复原样式。MacOS 的「终端」保留当前主题，重定向和文件日志使用纯文本。按回车继续，误输入文字或空格时会重新等待。`Ctrl+C` 或输入结束可停止。公网开放、数据库归零等操作保留各自的确认步骤。
+
+同一产品同一版本的多环境部署共用运行代码，按[跨平台同步规则](./AGENTS.md#deployment-parity)逐端验证。JobsIM 的[基础版](./JobsIM/JobsIM@1/部署/README.md#edition-state)和[标准版](./JobsIM/JobsIM@2/部署/README.md#edition-state)各有独立实例。原目录改为分组后，基础版在核验父仓登记、原部署身份及锁后接续数据。两期均已通过 MacOS 回环集成和六系统脚本隔离检查，Windows 与四个 Linux 发行版的原生部署仍待验证。
 
 JobsIM、学术服务平台和啄木鸟维修平台的前台部署每轮只提示一次关窗影响。耗时阶段在原行更新秒数和进度，行尾旋转表示仍在运行。JobsIM 的 MacOS 部署与反部署在[交互终端](./JobsIM/JobsIM@1/部署/MacOS/README.md#terminal-colors)按阶段和结果着色，日志保留纯文本。JobsIM 的 [MacOS 后端实例](./JobsIM/JobsIM@1/部署/MacOS/README.md#instance-location)与桌面应用分开存放。若原调试实例缺失，可选择从零部署，旧引用与[备份](./JobsIM/JobsIM@1/部署/MacOS/README.md#backup)单独保留。
 
