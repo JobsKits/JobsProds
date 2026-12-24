@@ -25,7 +25,7 @@
 
 ## 🔥 <span id="前言">前言</span>
 
-> 当前总行数：85（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
+> 当前总行数：86（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
 
 JobsProds 通过 [**Git**](https://git-scm.com/) [子模块](#submodules)汇集 **12 个独立工程**。每个工程单独管理源码、版本和发布流程。同一产品的各端放在一起，独立中间件与宿主平级。
 
@@ -141,9 +141,11 @@ JobsIM、学术服务平台和啄木鸟维修平台的前台部署每轮只提�
 
 **官网自动发布**　各仓推送到 `main` 后单独构建官网。以下链接指向各自的工作流文件。[JobsIM](./JobsIM@1/.github/workflows/jobsim-pages.yml)、[JobsIMKits](./JobsIMKits/.github/workflows/website-pages.yml)、[JobsMobileDB](./JobsMobileDB/.github/workflows/website-pages.yml)、[JobsInlineAsk](./JobsInlineAsk/.github/workflows/Pages.yml)、[JobsOCR](./JobsOCR/.github/workflows/website-pages.yml)、[JobsRelayKits](./JobsRelayKits/.github/workflows/website-pages.yml)、[JobsRemote](./JobsRemote/.github/workflows/website-pages.yml)、[JobsRemoteKits](./JobsRemoteKits/.github/workflows/website-pages.yml)、[啄木鸟维修平台](./啄木鸟维修平台/.github/workflows/website-pages.yml)。线上状态以对应提交的部署记录和实际页面为准。自托管服务、管理后台及远控会话仍需独立部署。
 
+**官网主题**　[JobsIM 一期](./JobsIM@1/官网/index.html)、[二期](./JobsIM@2/官网/index.html)和两个组件官网（[JobsIMKits](./JobsIMKits/官网/index.html)、[JobsMobileDB](./JobsMobileDB/官网/index.html)）的顶栏均可选白天、黑夜或跟随系统。JobsIM 初次打开为黑夜，两个组件默认跟随系统。浏览器保留有效选择，旧主题值失效时恢复为跟随系统。主站和随站发布的组件页面已在本机浏览器验证，线上版本待验。
+
 **官网导航**　九个产品官网的顶栏都按正文顺序列出各组，滚动时始终可见。组名到达顶栏下方后吸顶，读完本组再移出。右下角箭头立即跳到页首或页尾。页首只显示向下，页尾只显示向上，页中双向可用，整页可见时隐藏两键。[JobsIM](./JobsIM@1/官网/README.md) 显示右下角客服时，箭头移到顶栏下方的左上角。已用本机浏览器核对桌面和手机宽度，线上新版待验。
 
-可从 [JobsIM 顶栏](./JobsIM@1/官网/index.html#communication)直达工程自评、通信协议、后端微服务、数据库与版本、内部架构等章节，展开「项目特色」可选其中四个主题。各项目的官网源码和资源直接放在 `官网/`，只从 `官网/index.html` 进入，发布包在官网目录外生成。官网中的远程仓库、站外文档和其他独立项目官网在新标签页打开，原页保留阅读位置。站内章节和业务路由沿用原有跳转方式。[官网产品线](./JobsIM@1/官网/README.md#products)分四类列出七种客户端。[JobsIM官网](https://jobskits.github.io/JobsIM/)、[JobsIMKits](https://jobskits.github.io/JobsIM/JobsIMKits/) 和 [JobsMobileDB](https://jobskits.github.io/JobsIM/JobsMobileDB/) 在 JobsIM 的 `main` 收到推送后[一起发布](./JobsIM@1/官网/README.md#github-pages)。[自托管部署](./JobsIM@1/官网/README.md#self-hosted-sites)也包含这三个官网。
+可从 [JobsIM 顶栏](./JobsIM@1/官网/index.html#communication)直达工程自评、通信协议、后端微服务、数据库与版本、内部架构等章节，展开「项目特色」可查看四个子标题。各项目的官网源码和资源直接放在 `官网/`，只从 `官网/index.html` 进入，发布包在官网目录外生成。官网中的远程仓库、站外文档和其他独立项目官网在新标签页打开，原页保留阅读位置。站内章节和业务路由沿用原有跳转方式。[官网产品线](./JobsIM@1/官网/README.md#products)分四类列出七种客户端。[JobsIM官网](https://jobskits.github.io/JobsIM/)、[JobsIMKits](https://jobskits.github.io/JobsIM/JobsIMKits/) 和 [JobsMobileDB](https://jobskits.github.io/JobsIM/JobsMobileDB/) 在 JobsIM 的 `main` 收到推送后[一起发布](./JobsIM@1/官网/README.md#github-pages)。[自托管部署](./JobsIM@1/官网/README.md#self-hosted-sites)也包含这三个官网。
 
 ## 六、<span id="markdown">文档目录与 Git 过滤器</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
