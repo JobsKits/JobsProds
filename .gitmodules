@@ -4,7 +4,7 @@
 	url = https://github.com/JobsKits/JobsDeviceInfo.git
 	branch = main
 [submodule "JobsIM"]
-	path = JobsIM@1
+	path = JobsIM/JobsIM@1
 	url = ../JobsIM.git
 	branch = main
 [submodule "JobsIMKits"]
@@ -48,6 +48,6 @@
 	url = https://github.com/JobsKits/JobsLanguageLearning.git
 	branch = main
 [submodule "JobsIM@2"]
-	path = JobsIM@2
+	path = JobsIM/JobsIM@2
 	url = ../JobsIM.git
 	branch = standard
